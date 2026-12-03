@@ -424,6 +424,15 @@ export const TOUR_DATES = [
     ticketUrl:
       'https://centralticket.net/11273?utm_source=productora&utm_medium=affiliate&utm_campaign=venta-1253-2026-11',
   },
+  {
+    id: 'necochea-1219',
+    date: '19/12',
+    fullDate: '2026-12-19',
+    venue: 'Sahara Club de Playa',
+    city: 'NECOCHEA, BUENOS AIRES',
+    image: '/images/flyers/necochea-1219.webp',
+    ticketUrl: 'https://okentrada.com/evento/431e05f4-c630-4f53-90dc-3fd3906c9be5',
+  },
 ];
 
 export const TWEETS = [
